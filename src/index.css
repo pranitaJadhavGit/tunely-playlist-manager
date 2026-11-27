@@ -1,0 +1,24 @@
+@import "tailwindcss";
+
+@theme {
+  --color-gray-500: #c8a9ab;
+}
+@utility glass {
+  background: rgb(255 255 255 / 0.07);
+  border: 1px solid rgb(255 255 255 / 0.12);
+  backdrop-filter: blur(16px);
+}
+@utility grad {
+  background: linear-gradient(135deg, #ff7a6b, #a81d2d);
+  color: white;
+}
+body {
+  min-height: 100vh;
+  color: #fff;
+  background: radial-gradient(circle at top, #5c1a1f, #120809 65%) fixed #120809;
+}
+
+@keyframes wave {
+  0%, 100% { transform: scaleY(0.3); }
+  50% { transform: scaleY(1); }
+}

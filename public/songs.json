@@ -1,0 +1,12 @@
+[
+ {"id":1,"title":"Monsoon Drive","artist":"Aarav","genre":"Pop","duration":214},
+ {"id":2,"title":"City Lights","artist":"Neon Owl","genre":"Electronic","duration":188},
+ {"id":3,"title":"Paper Boats","artist":"Meera","genre":"Indie","duration":242},
+ {"id":4,"title":"Midnight Chai","artist":"The Locals","genre":"Jazz","duration":267},
+ {"id":5,"title":"Run Free","artist":"Kabir","genre":"Rock","duration":231},
+ {"id":6,"title":"Slow Sunday","artist":"Meera","genre":"Indie","duration":205},
+ {"id":7,"title":"Pulse","artist":"Neon Owl","genre":"Electronic","duration":176},
+ {"id":8,"title":"Golden Hour","artist":"Aarav","genre":"Pop","duration":199},
+ {"id":9,"title":"Blue Raga","artist":"Ishaan","genre":"Classical","duration":312},
+ {"id":10,"title":"Static","artist":"Kabir","genre":"Rock","duration":223}
+]
