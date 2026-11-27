@@ -8,6 +8,7 @@ import Playlists from './components/Playlists';
 import PlaylistDetails from './components/PlaylistDetails';
 import PlayerBar from './components/PlayerBar';
 import AddToPlaylist from './components/AddToPlaylist';
+import useTone from './hooks/useTone';
 
 export default function App() {
   const { songs, loading, error } = useSongs();
@@ -18,6 +19,7 @@ export default function App() {
   const [songToAdd, setSongToAdd] = useState(null);
   const [now, setNow] = useState(null);
   const [playing, setPlaying] = useState(false);
+  useTone(now?.songId, playing);
 
   const selected = playlists.find((p) => p.id === selectedId);
   const updateSongs = (songIds) =>

@@ -8,7 +8,7 @@ npm run dev
 ```
 
 ## Assumptions
-- No real audio; the player only shows state
+- Playback uses generated demo tones (Web Audio API), not real recordings
 - Playlist names are unique, ignoring case
 - Playlists are saved per browser
 - Total duration is rounded to the nearest minute
